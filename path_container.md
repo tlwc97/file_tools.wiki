@@ -11,11 +11,16 @@ Takes a file path argument and parses it to instance attributes dir, name and ex
 
 `x = Path(path)`
 
+***
+
 `# changes x.name and x.ext but not x.dir`
+
 `x.File = new_file`
 
 `# changes x.dir, x.name and x.ext`
+
 `x.Path = new_path`
 
 `# x.dir, x.name and x.ext have no special behavior, but changing them changes the return values of Path and File`
+
 `## changing x.dir will not alter the return value of File`
