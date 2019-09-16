@@ -1,5 +1,17 @@
 ## data_converter:
 
+***
+
+## df(path, df=None)
+
+> function
+
+## string(path, string=None)
+
+> function
+
+
+
 * converts to pandas.DataFrame from csv, xlsx, json, and html
 
   * df(path) -> pandas.DataFrame
