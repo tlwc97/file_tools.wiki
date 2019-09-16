@@ -1,35 +1,25 @@
-## data_converter:
+## data_converter
 
 ***
 
-## df(path, df=None)
+### df(path, df=None)
 
 > function
 
-## string(path, string=None)
+`If the df parameter is not given an argument, the file referenced by path is read into a pandas.DataFrame and the dataframe is returned. If the df parameter is given a dataframe, the dataframe is written to the file referenced by path and path is returned. Supported file types are csv, xlsx, json and html.`
+
+### string(path, string=None)
 
 > function
 
+`If the string parameter is not given an argument, the file referenced by path is read into a str and the str is returned. If the string parameter is given a str, the str is written to the file referenced by path and path is returned. Supported file types are txt, sql, py and html`
 
+### file(src, dest)
 
-* converts to pandas.DataFrame from csv, xlsx, json, and html
+> function
 
-  * df(path) -> pandas.DataFrame
+src -> path representing the file to be read
 
-* converts from pandas.DataFrame to csv, xlsx, json, and html
+dest -> path representing the file to be written
 
-  * df(path, df) -> destination file path  
-  
-* converts to str from txt, sql, py, and html
-
-  * string(path) -> str
-
-* converts from str to txt, sql, py, and html
-
-  * string(path, string) -> destination file path
-
-* converts from one file type to another
-  
-  * supported file extensions(csv, xlsx, json)
-
-  * file(src, dest) -> destination file path
+If src is an html file and dest is a txt file, or vice versa, string is used to read src and write dest. Otherwise df() is used to read src and write dest. Supported file types are csv, xlsx, json and html.
